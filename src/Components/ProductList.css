@@ -1,0 +1,11 @@
+.product-list {
+    flex: 1;
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* force 4 columns */
+    gap: 20px;
+}

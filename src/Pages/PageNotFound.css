@@ -1,0 +1,9 @@
+.notfound {
+    text-align: center;
+    padding: 50px;
+}
+
+.notfound h1 {
+    font-size: 80px;
+    color: red;
+}
